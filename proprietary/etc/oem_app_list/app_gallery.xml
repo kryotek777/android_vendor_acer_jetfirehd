@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<oemapp>
+    <app
+        name="app_appsgbolt.apk"
+        package="com.inmobi.oem.appsgallery"
+        versioncode="400002724"
+        country="US,UK,IN,AU,NZ,CA" />
+</oemapp>
+
+
+
